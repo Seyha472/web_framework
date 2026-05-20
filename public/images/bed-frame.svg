@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Upholstered bed frame with soft headboard">
+  <defs>
+    <linearGradient id="bedGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8dcc8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4c4b0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f5f1eb"/>
+  
+  <!-- Headboard -->
+  <rect x="100" y="80" width="600" height="160" rx="20" fill="url(#bedGradient)" stroke="#9a8774" stroke-width="3"/>
+  <ellipse cx="400" cy="160" rx="280" ry="70" fill="#e8dcc8" opacity="0.6"/>
+  
+  <!-- Decorative headboard panels -->
+  <rect x="150" y="110" width="120" height="110" rx="10" fill="#d4c4b0" opacity="0.7"/>
+  <rect x="530" y="110" width="120" height="110" rx="10" fill="#d4c4b0" opacity="0.7"/>
+  <rect x="290" y="95" width="220" height="30" rx="15" fill="#c9b8a4"/>
+  
+  <!-- Mattress -->
+  <rect x="120" y="240" width="560" height="180" rx="15" fill="#e8dcc8" stroke="#9a8774" stroke-width="3"/>
+  
+  <!-- Mattress quilting details -->
+  <line x1="200" y1="240" x2="200" y2="420" stroke="#d4c4b0" stroke-width="2" opacity="0.5"/>
+  <line x1="280" y1="240" x2="280" y2="420" stroke="#d4c4b0" stroke-width="2" opacity="0.5"/>
+  <line x1="360" y1="240" x2="360" y2="420" stroke="#d4c4b0" stroke-width="2" opacity="0.5"/>
+  <line x1="440" y1="240" x2="440" y2="420" stroke="#d4c4b0" stroke-width="2" opacity="0.5"/>
+  <line x1="520" y1="240" x2="520" y2="420" stroke="#d4c4b0" stroke-width="2" opacity="0.5"/>
+  <line x1="600" y1="240" x2="600" y2="420" stroke="#d4c4b0" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Pillows -->
+  <ellipse cx="280" cy="250" rx="80" ry="60" fill="#f0e6dc" stroke="#c9b8a4" stroke-width="2"/>
+  <ellipse cx="520" cy="250" rx="80" ry="60" fill="#f0e6dc" stroke="#c9b8a4" stroke-width="2"/>
+  
+  <!-- Bedframe base -->
+  <rect x="100" y="420" width="600" height="30" rx="15" fill="#9a8774"/>
+  <rect x="100" y="450" width="600" height="8" fill="#7a6d5f"/>
+  
+  <!-- Legs -->
+  <rect x="150" y="458" width="35" height="120" rx="8" fill="#5a4f47"/>
+  <rect x="615" y="458" width="35" height="120" rx="8" fill="#5a4f47"/>
+  <rect x="320" y="458" width="35" height="120" rx="8" fill="#5a4f47"/>
+  <rect x="445" y="458" width="35" height="120" rx="8" fill="#5a4f47"/>
+  
+  <!-- Soft shadow under bed -->
+  <ellipse cx="400" cy="585" rx="300" ry="15" fill="#9a8774" opacity="0.15"/>
+</svg>

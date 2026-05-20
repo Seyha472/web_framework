@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Patio dining set illustration">
+  <rect width="800" height="600" fill="#eef2f3"/>
+  <rect x="140" y="260" width="520" height="260" rx="30" fill="#d6c1a8"/>
+  <rect x="160" y="280" width="180" height="180" rx="20" fill="#f5f1eb"/>
+  <rect x="460" y="280" width="180" height="180" rx="20" fill="#f5f1eb"/>
+  <rect x="360" y="300" width="80" height="140" rx="15" fill="#b48a6c"/>
+  <rect x="260" y="320" width="280" height="40" rx="20" fill="#8a6b5f" opacity="0.7"/>
+  <path d="M220 260 Q240 220 280 260" fill="#d6c1a8"/>
+  <path d="M540 260 Q560 220 600 260" fill="#d6c1a8"/>
+  <circle cx="290" cy="420" r="16" fill="#8a6b5f"/>
+  <circle cx="510" cy="420" r="16" fill="#8a6b5f"/>
+  <line x1="400" y1="260" x2="400" y2="190" stroke="#8a6b5f" stroke-width="12"/>
+  <path d="M240 190 Q400 120 560 190" fill="none" stroke="#8a6b5f" stroke-width="14"/>
+  <rect x="240" y="190" width="320" height="100" rx="20" fill="#f0e6dc"/>
+</svg>
